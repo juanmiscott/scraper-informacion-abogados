@@ -1,0 +1,67 @@
+[
+  {
+    "nombre": "JOSE",
+    "apellido": "PRADEL ALFARO",
+    "numeroColegiado": "880",
+    "estado": "Ejerciente",
+    "fechaIncorporacion": "1979-07-07",
+    "direccion": "AVDA ALEXANDRE ROSSELLÓ, Nº 4-2º DCHA( ESQUINA C/ MANACOR)",
+    "poblacion": "07002 Palma",
+    "provincia": "ILLES BALEARS",
+    "telefono": "971227399",
+    "movil": "696448851",
+    "correoElectronico": "administracion@pradelalfaro.es"
+  },
+  {
+    "nombre": "JESUS MARIA",
+    "apellido": "ALONSO SORIA",
+    "numeroColegiado": "965",
+    "estado": "Ejerciente",
+    "fechaIncorporacion": "1979-12-11",
+    "direccion": "AVD. ALEJANDRO ROSSELLO, Nº 31-3º",
+    "poblacion": "07002 Palma",
+    "provincia": "ILLES BALEARS",
+    "telefono": "971714611",
+    "movil": "",
+    "correoElectronico": "jalonsosoria@telefonica.net"
+  },
+  {
+    "nombre": "CARMEN BEATRIZ",
+    "apellido": "GARCIA SORANDO",
+    "numeroColegiado": "6264",
+    "estado": "Ejerciente",
+    "fechaIncorporacion": "2016-04-15",
+    "direccion": "CL.ARGELAGUES Nº 3, APTO.22",
+    "poblacion": "07817 Platja Den Bossa",
+    "provincia": "ILLES BALEARS",
+    "telefono": "616612205",
+    "movil": "616612205",
+    "correoElectronico": "beatrizgsorando@icam.es"
+  },
+  {
+    "nombre": "LEOPOLDO",
+    "apellido": "PEREZ-FONTAN ESTEFANIA",
+    "numeroColegiado": "582",
+    "estado": "Ejerciente",
+    "fechaIncorporacion": "1971-09-03",
+    "direccion": "CALLE TOUS Y MAROTO, 12-ENTLO",
+    "poblacion": "07001 Palma",
+    "provincia": "ILLES BALEARS",
+    "telefono": "971710846",
+    "movil": "661992388",
+    "correoElectronico": "abogados@perezfontan.com"
+  },
+  {
+    "nombre": "DEMETRIO",
+    "apellido": "MADRID ALONSO",
+    "numeroColegiado": "4234",
+    "estado": "Ejerciente",
+    "fechaIncorporacion": "2003-07-25",
+    "direccion": "CL.UNION Nº 2-A, 1º-A",
+    "poblacion": "07001 Palma",
+    "provincia": "ILLES BALEARS",
+    "telefono": "971711165",
+    "movil": "",
+    "correoElectronico": ""
+  }
+]
